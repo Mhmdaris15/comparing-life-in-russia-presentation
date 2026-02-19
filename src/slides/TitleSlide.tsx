@@ -17,7 +17,10 @@ const TitleSlide = ({ isActive }: TitleSlideProps) => (
             <h2 className="text-2xl md:text-3xl text-slate-400 font-light mb-12">
                 Western Media Portrayal <span className="text-sky-400 px-2">vs</span> Reality on the Ground
             </h2>
-            <div className="text-sm text-slate-500 uppercase tracking-widest mt-12">
+            <div className="text-lg text-slate-300 mt-8 font-light">
+                Muhammad Aris Septanugroho
+            </div>
+            <div className="text-sm text-slate-500 uppercase tracking-widest mt-4">
                 A Toastmasters Presentation
             </div>
         </div>
